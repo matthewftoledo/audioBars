@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    background: #0f172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.wrapper {
+    /* make a vertical flex column and center its contents */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 800px;
+    box-sizing: border-box;
+    padding: 20px;
+}
+
+.header, 
+.footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #38bdf8;
+}
+
+.header p {
+    margin: 0 0 10px 0;
+}
+
+.footer p {
+    font-size: 0.8rem;
+    margin: 10px 0 0 0;
+}
+
+.bars {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    height: 120px;
+}
+
+.bar {
+    width: 6px;
+    background: #38bdf8;
+    border-radius: 3px;
+    animation: pulse 1s ease-in-out infinite;
+    animation-delay: calc(var(--i) * 0.1s);
+    transform-origin: center;
+}
+
+@keyframes pulse {
+    0%, 100% { height: 20px; }
+    50% { height: 100px; }
+}
